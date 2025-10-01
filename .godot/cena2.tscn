@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://dio0buqsc65qa"]
+
+[ext_resource type="PackedScene" uid="uid://b176rx4712xac" path="res://cena1.tscn" id="1_dem5k"]
+[ext_resource type="Texture2D" uid="uid://c1ur3apqo05b3" path="res://assents/cenarios/floresta0.png" id="2_4fnnr"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Node2D" parent="." instance=ExtResource("1_dem5k")]
+position = Vector2(-4, 9)
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_mirroring = Vector2(1792, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+position = Vector2(2075, 325)
+scale = Vector2(1.02846, 1.12326)
+texture = ExtResource("2_4fnnr")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]

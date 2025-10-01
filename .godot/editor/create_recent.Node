@@ -1,0 +1,12 @@
+AudioStreamPlayer2D
+Camera2D
+CollisionShape2D
+AnimatedSprite2D
+Sprite2D
+CharacterBody2D
+AnimationPlayer
+StaticBody2D
+ParallaxLayer
+ParallaxBackground
+Parallax2D
+Node2D
